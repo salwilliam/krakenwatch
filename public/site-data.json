@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T11:26:03.928Z",
+  "updated_at": "2026-12-21T20:40:37.505Z",
   "updated_display": "December 21, 2026",
   "ink": {
-    "tvl_millions": 144.8,
-    "protocol_count": 36
+    "tvl_millions": 145,
+    "protocol_count": 38
   },
   "ipo": {
     "polymarket_pct": 0.1,
@@ -11,7 +11,7 @@
     "avg_pct": 0.5
   },
   "secondary_market": {
-    "hiive_pps": 20.87,
+    "hiive_pps": 20.85,
     "forge_pps": 28.63,
     "npm_pps": 27.89,
     "notice_pps": 21.86,
@@ -66,97 +66,97 @@
     }
   },
   "xstocks": {
-    "ink_tvl_millions": 144.8,
-    "ink_protocol_count": 36,
+    "ink_tvl_millions": 145,
+    "ink_protocol_count": 38,
     "ink_dex_24h_millions": 17.69,
     "ink_dex_7d_millions": 91.25,
     "ink_dex_30d_millions": 431,
     "ink_dex_change_1d_pct": 50.9,
     "ink_dex_change_7d_pct": 38.8,
-    "total_market_cap_millions": 872.9,
-    "total_vol_24h_millions": 29.4,
+    "total_market_cap_millions": 864.6,
+    "total_vol_24h_millions": 47.2,
     "asset_count": 41,
     "asset_leaders": [
       {
         "symbol": "NVDAX",
-        "mcap_m": 159.9,
-        "vol_24h_m": 5.1,
-        "change_24h_pct": 3.3,
-        "share_pct": 18.3
+        "mcap_m": 156,
+        "vol_24h_m": 8.3,
+        "change_24h_pct": 0.3,
+        "share_pct": 18
       },
       {
         "symbol": "CRCLX",
-        "mcap_m": 102.3,
-        "vol_24h_m": 2,
-        "change_24h_pct": -1.8,
-        "share_pct": 11.7
+        "mcap_m": 103.6,
+        "vol_24h_m": 3.7,
+        "change_24h_pct": -1.1,
+        "share_pct": 12
       },
       {
         "symbol": "MSTRX",
-        "mcap_m": 92.2,
-        "vol_24h_m": 0.9,
-        "change_24h_pct": -3.2,
-        "share_pct": 10.6
-      },
-      {
-        "symbol": "SPCXX",
-        "mcap_m": 86.8,
-        "vol_24h_m": 2.5,
-        "change_24h_pct": -0.3,
-        "share_pct": 9.9
+        "mcap_m": 90.8,
+        "vol_24h_m": 1.7,
+        "change_24h_pct": -6.4,
+        "share_pct": 10.5
       },
       {
         "symbol": "SPYX",
-        "mcap_m": 84.9,
-        "vol_24h_m": 1.6,
-        "change_24h_pct": 0.3,
-        "share_pct": 9.7
+        "mcap_m": 85.5,
+        "vol_24h_m": 2.1,
+        "change_24h_pct": 0.4,
+        "share_pct": 9.9
+      },
+      {
+        "symbol": "SPCXX",
+        "mcap_m": 85.2,
+        "vol_24h_m": 3.8,
+        "change_24h_pct": -2.9,
+        "share_pct": 9.9
       }
     ],
     "top_volume": [
       {
         "symbol": "NVDAX",
-        "vol_24h_m": 5.1,
-        "change_24h_pct": 3.3
+        "vol_24h_m": 8.3,
+        "change_24h_pct": 0.3
       },
       {
         "symbol": "COINX",
-        "vol_24h_m": 3.7,
-        "change_24h_pct": -1.9
+        "vol_24h_m": 5.3,
+        "change_24h_pct": 1.6
+      },
+      {
+        "symbol": "TSLAX",
+        "vol_24h_m": 5.1,
+        "change_24h_pct": 0.6
       },
       {
         "symbol": "AAPLX",
-        "vol_24h_m": 3.6,
-        "change_24h_pct": -0.6
+        "vol_24h_m": 4.8,
+        "change_24h_pct": 0.8
       },
       {
         "symbol": "SPCXX",
-        "vol_24h_m": 2.5,
-        "change_24h_pct": -0.3
-      },
-      {
-        "symbol": "CRCLX",
-        "vol_24h_m": 2,
-        "change_24h_pct": -1.8
+        "vol_24h_m": 3.8,
+        "change_24h_pct": -2.9
       }
     ],
-    "last_refreshed": "2026-12-21T11:26:03.928Z"
+    "last_refreshed": "2026-12-21T20:40:37.505Z"
   },
   "coinbase_stock": {
-    "price_usd": 93.52,
-    "market_cap_millions": 11,
-    "change_pct": -1.92,
-    "last_refreshed": "2026-12-21T11:26:03.928Z"
+    "price_usd": 97.35,
+    "market_cap_millions": 12,
+    "change_pct": 1.63,
+    "last_refreshed": "2026-12-21T20:40:37.505Z"
   },
   "base_l2": {
-    "tvl_millions": 3867,
+    "tvl_millions": 3868,
     "dex_24h_millions": 902.5,
     "dex_7d_millions": 6950.3,
-    "last_refreshed": "2026-12-21T11:26:03.928Z"
+    "last_refreshed": "2026-12-21T20:40:37.505Z"
   },
   "ink_app_metrics": {
     "tydro": {
-      "tvl_millions": 93.44
+      "tvl_millions": 94.01
     },
     "velodrome": {
       "tvl_millions": 0.03,
@@ -167,8 +167,8 @@
       "volume_24h_millions": 0
     },
     "inkyswap": {
-      "tvl_millions": 0.67,
-      "volume_24h_millions": 0.98
+      "tvl_millions": 0.65,
+      "volume_24h_millions": 0.55
     },
     "sentry": {
       "tvl_millions": 0.07
@@ -176,6 +176,6 @@
     "nado": {
       "volume_24h_millions": 0.17
     },
-    "last_refreshed": "2026-12-21T11:26:03.928Z"
+    "last_refreshed": "2026-12-21T20:40:37.505Z"
   }
 }
