@@ -1,162 +1,162 @@
 {
-  "updated_at": "2027-01-01T01:05:48.407Z",
+  "updated_at": "2027-01-01T12:02:37.455Z",
   "updated_display": "January 1, 2027",
   "ink": {
-    "tvl_millions": 149,
+    "tvl_millions": 150.1,
     "protocol_count": 47
   },
   "ipo": {
-    "polymarket_pct": 0.1,
-    "kalshi_pct": 0.5,
-    "avg_pct": 0.5
+    "polymarket_pct": 43.5,
+    "kalshi_pct": 50,
+    "avg_pct": 46.3
   },
   "secondary_market": {
-    "hiive_pps": 21.03,
+    "hiive_pps": 21.13,
     "forge_pps": 27,
     "npm_pps": 23.86,
     "notice_pps": 21.86,
-    "avg_pps": 23.41,
+    "avg_pps": 23.46,
     "volume_30d_est_m": 13.5,
     "volume_note": "Est. 30D vol. across all venues · based on Hiive H50 activity",
     "updated": "January 1, 2027"
   },
   "prediction_markets": {
     "ipo": {
-      "kalshi_pct": 0.5,
-      "polymarket_pct": 0.1,
-      "mktcap_16b_pct": 0.1,
-      "largest_excl_spacex_pct": 10
+      "kalshi_pct": 50,
+      "polymarket_pct": 43.5,
+      "mktcap_16b_pct": 0,
+      "largest_excl_spacex_pct": 0
     },
     "underwriters": [
       {
         "bank": "Morgan Stanley",
         "ticker": "MS",
-        "pct": 1
-      },
-      {
-        "bank": "Goldman Sachs",
-        "ticker": "GS",
-        "pct": 1
-      },
-      {
-        "bank": "Citigroup",
-        "ticker": "CITI",
-        "pct": 1
-      },
-      {
-        "bank": "Bank of America",
-        "ticker": "BOA",
-        "pct": 1
+        "pct": 50
       },
       {
         "bank": "JPMorgan Chase",
         "ticker": "JPM",
-        "pct": 0.5
+        "pct": 50
+      },
+      {
+        "bank": "Goldman Sachs",
+        "ticker": "GS",
+        "pct": 50
+      },
+      {
+        "bank": "Citigroup",
+        "ticker": "CITI",
+        "pct": 50
+      },
+      {
+        "bank": "Bank of America",
+        "ticker": "BOA",
+        "pct": 50
       }
     ],
     "regulatory": {
-      "clarity_act_pct": 0.1,
+      "clarity_act_pct": 0,
       "crypto_structure_aug_pct": 50
     },
     "ink_fdv": {
-      "above_250m_pct": 0.3,
-      "above_500m_pct": 0.2,
-      "above_1b_pct": 0.1,
-      "above_2b_pct": 0.3
+      "above_250m_pct": 0,
+      "above_500m_pct": 0,
+      "above_1b_pct": 0,
+      "above_2b_pct": 0
     }
   },
   "xstocks": {
-    "ink_tvl_millions": 149,
+    "ink_tvl_millions": 150.1,
     "ink_protocol_count": 47,
-    "ink_dex_24h_millions": 18.42,
-    "ink_dex_7d_millions": 226.21,
-    "ink_dex_30d_millions": 684.6,
-    "ink_dex_change_1d_pct": -43.6,
-    "ink_dex_change_7d_pct": -46,
-    "total_market_cap_millions": 856.3,
-    "total_vol_24h_millions": 45.3,
+    "ink_dex_24h_millions": 19.91,
+    "ink_dex_7d_millions": 227.95,
+    "ink_dex_30d_millions": 686.4,
+    "ink_dex_change_1d_pct": -39.1,
+    "ink_dex_change_7d_pct": -41.6,
+    "total_market_cap_millions": 861.2,
+    "total_vol_24h_millions": 38.1,
     "asset_count": 41,
     "asset_leaders": [
       {
         "symbol": "NVDAX",
-        "mcap_m": 150.5,
-        "vol_24h_m": 4.1,
-        "change_24h_pct": -1.4,
+        "mcap_m": 151.6,
+        "vol_24h_m": 3.4,
+        "change_24h_pct": 0,
         "share_pct": 17.6
       },
       {
         "symbol": "MSTRX",
-        "mcap_m": 103.3,
-        "vol_24h_m": 2.7,
-        "change_24h_pct": -4.6,
+        "mcap_m": 104.2,
+        "vol_24h_m": 2.3,
+        "change_24h_pct": -2.9,
         "share_pct": 12.1
       },
       {
         "symbol": "CRCLX",
-        "mcap_m": 98.2,
-        "vol_24h_m": 3.5,
-        "change_24h_pct": -3.4,
+        "mcap_m": 99.1,
+        "vol_24h_m": 2.8,
+        "change_24h_pct": -1.4,
         "share_pct": 11.5
       },
       {
         "symbol": "SPYX",
-        "mcap_m": 87.1,
-        "vol_24h_m": 2.9,
-        "change_24h_pct": -1.1,
-        "share_pct": 10.2
+        "mcap_m": 87.2,
+        "vol_24h_m": 2.5,
+        "change_24h_pct": -0.5,
+        "share_pct": 10.1
       },
       {
         "symbol": "SPCXX",
-        "mcap_m": 86.5,
-        "vol_24h_m": 3.5,
-        "change_24h_pct": 1.1,
+        "mcap_m": 86.8,
+        "vol_24h_m": 3.1,
+        "change_24h_pct": 1.5,
         "share_pct": 10.1
       }
     ],
     "top_volume": [
       {
         "symbol": "TSLAX",
-        "vol_24h_m": 6.6,
-        "change_24h_pct": 0.7
+        "vol_24h_m": 6.3,
+        "change_24h_pct": 2.1
       },
       {
         "symbol": "COINX",
-        "vol_24h_m": 6.2,
-        "change_24h_pct": -3.8
+        "vol_24h_m": 5.1,
+        "change_24h_pct": -2.1
       },
       {
         "symbol": "AAPLX",
-        "vol_24h_m": 4.5,
-        "change_24h_pct": -0.9
+        "vol_24h_m": 3.9,
+        "change_24h_pct": -0.3
       },
       {
         "symbol": "NVDAX",
-        "vol_24h_m": 4.1,
-        "change_24h_pct": -1.4
+        "vol_24h_m": 3.4,
+        "change_24h_pct": 0
       },
       {
         "symbol": "SPCXX",
-        "vol_24h_m": 3.5,
-        "change_24h_pct": 1.1
+        "vol_24h_m": 3.1,
+        "change_24h_pct": 1.5
       }
     ],
-    "last_refreshed": "2027-01-01T01:05:48.407Z"
+    "last_refreshed": "2027-01-01T12:02:37.455Z"
   },
   "coinbase_stock": {
-    "price_usd": 94.07,
+    "price_usd": 94.83,
     "market_cap_millions": 11,
-    "change_pct": -3.8,
-    "last_refreshed": "2027-01-01T01:05:48.407Z"
+    "change_pct": -2.07,
+    "last_refreshed": "2027-01-01T12:02:37.455Z"
   },
   "base_l2": {
-    "tvl_millions": 4201,
-    "dex_24h_millions": 990.9,
-    "dex_7d_millions": 5706.8,
-    "last_refreshed": "2027-01-01T01:05:48.407Z"
+    "tvl_millions": 4230,
+    "dex_24h_millions": 985.1,
+    "dex_7d_millions": 5753.9,
+    "last_refreshed": "2027-01-01T12:02:37.455Z"
   },
   "ink_app_metrics": {
     "tydro": {
-      "tvl_millions": 97.52
+      "tvl_millions": 98.59
     },
     "velodrome": {
       "tvl_millions": 0.03,
@@ -168,14 +168,14 @@
     },
     "inkyswap": {
       "tvl_millions": 0.62,
-      "volume_24h_millions": 0.08
+      "volume_24h_millions": 0.05
     },
     "sentry": {
-      "tvl_millions": 0.07
+      "tvl_millions": 0.12
     },
     "nado": {
-      "volume_24h_millions": 0.24
+      "volume_24h_millions": 2.8
     },
-    "last_refreshed": "2027-01-01T01:05:48.407Z"
+    "last_refreshed": "2027-01-01T12:02:37.455Z"
   }
 }
